@@ -1,0 +1,16 @@
+# Personal quiz progress
+.quiz_history.json
+__pycache__/
+*.pyc
+
+# Third-party / copyrighted study material — keep out of the repo
+resources/third-party/
+*Messer*.pdf
+*Study Notes*.pdf
+practice test*.pdf
+Career in CyberSec.pdf
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store

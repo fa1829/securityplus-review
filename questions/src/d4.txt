@@ -1,0 +1,167 @@
+# Domain 4 — Security Operations
+4.1|S|A company wants every new Windows server deployed with the same hardened settings from CIS Benchmarks. First step?|Establish a secure baseline|Run a penetration test|Buy cyber insurance|Deploy a honeypot|Define the baseline, then deploy and maintain it.
+4.1|M|Which wireless security protocol replaces the PSK handshake with SAE?|WPA3|WPA2-Personal|WEP|WPS|SAE resists offline dictionary attacks.
+4.1|S|An enterprise wants each Wi-Fi user to authenticate with their own AD credentials. Best configuration?|WPA3-Enterprise with 802.1X/RADIUS|WPA3-Personal with a shared passphrase|Open network with captive portal|WEP with MAC filtering|Enterprise mode uses individual credentials.
+4.1|S|Before deploying APs in a new office, the team measures signal strength to avoid dead zones and leakage outside. This is:|Site survey producing a heat map|War driving|Penetration testing|Port mirroring|Surveys plan coverage and placement.
+4.1|S|Employees use personal phones for work email; IT must wipe only corporate data if lost. Deployment model and tool?|BYOD with MDM containerization|COPE without MDM|CYOD with no policy|Corporate-owned kiosk|BYOD requires separation of corporate data.
+4.1|M|A model where the company owns the device but allows personal use is:|COPE|BYOD|CYOD|VDI|Corporate-Owned, Personally Enabled.
+4.1|M|Employees choose from a list of company-approved devices that the company buys. Model?|CYOD|BYOD|COPE|Shadow IT|Choose Your Own Device.
+4.1|S|Developers want to find insecure coding patterns in source code before compiling. Technique?|Static code analysis (SAST)|Dynamic analysis (DAST)|Fuzzing in production|Penetration testing|SAST analyzes code without running it.
+4.1|S|Users must be assured that a downloaded installer came from the vendor and wasn't modified. Control?|Code signing|Sandboxing|Input validation|Secure cookies|Signatures prove publisher and integrity.
+4.1|S|A suspicious attachment is executed in an isolated environment to observe behavior. This is:|Sandboxing|Code signing|Static analysis|Allow listing|Sandboxes contain execution.
+4.1|M|Setting the Secure and HttpOnly flags on cookies helps prevent:|Cookie theft via plaintext transmission and client-side scripts|SQL injection|Buffer overflow|DNS poisoning|Secure = HTTPS only; HttpOnly = no JS access.
+4.1|S|A form field accepting phone numbers rejects letters and enforces length server-side. This is:|Input validation|Output encoding only|Code signing|Sandboxing|Validation stops malformed and malicious input.
+4.1|M|Which hardening step applies to network switches?|Disable unused ports and change default credentials|Install antivirus on the switch|Enable all services|Use WEP for management|Remove unneeded exposure.
+4.1|S|An embedded medical device can't be hardened further. Best compensating approach?|Network segmentation and monitoring|Install EDR on it|Jailbreak it to patch|Expose it to the internet for vendor support|Isolate what you can't harden.
+4.1|M|Which tool is commonly used to push security settings to Windows domain machines?|Group Policy|SNMP|NetFlow|SPF|GPOs deploy and enforce baselines.
+4.1|S|A cloud team uses policy-as-code to prevent anyone from creating storage buckets without encryption. This is hardening of:|Cloud infrastructure|Mobile devices|RTOS|Wireless APs|Cloud hardening via enforced policies.
+4.1|M|Maintaining a secure baseline over time requires:|Monitoring for configuration drift and updating the baseline|Deploying it once only|Disabling logs|Removing MDM|Baselines must be maintained.
+4.2|S|An old HDD containing PII is to be reused internally. Best action?|Sanitize by securely overwriting|Physical shredding|Degaussing then reuse|Quick format|Sanitization allows reuse.
+4.2|S|SSDs with classified data must be disposed of permanently. Best method?|Physical destruction (shredding/pulverizing)|Degaussing|Quick format|Deleting partitions|Degaussing doesn't work on SSDs; destroy them.
+4.2|M|Using a strong magnetic field to erase magnetic media is:|Degaussing|Wiping|Pulverizing|Encryption|Works on HDDs/tapes, not SSDs.
+4.2|S|A disposal vendor shreds drives. What document should the company obtain?|Certificate of destruction|Chain of custody form for court|SLA|MOU|Proves media was destroyed.
+4.2|S|Regulations require keeping financial records for seven years and then deleting them. This is governed by:|Data retention policy|Legal hold|Change management|Acceptable use|Retention defines how long to keep data.
+4.2|M|Assigning a named owner and classification to each asset supports:|Accountability|Degaussing|Tokenization|Fail-open|Ownership ensures someone is responsible.
+4.2|S|Auditors find 40 laptops nobody can locate. Which process failed?|Asset tracking/inventory|Patch management|Change approval|Key escrow|Inventory and enumeration track assets.
+4.2|M|Security considerations during procurement include:|Vendor security posture and supported lifecycle|Only lowest price|Color of hardware|Number of USB ports only|Acquisition should consider security.
+4.2|S|Discovering all devices on the network, including unknown ones, is called:|Enumeration|Degaussing|Tokenization|Attestation|Enumeration finds assets.
+4.3|S|A vulnerability scan flags a vulnerability on a server, but investigation shows the patch is installed. This is a:|False positive|False negative|True positive|True negative|Reported but not actually present.
+4.3|S|A server was breached via a vulnerability the scanner never reported. This is a:|False negative|False positive|True positive|True negative|A real issue missed — the dangerous one.
+4.3|M|Which scan provides the most accurate view of missing patches on a host?|Credentialed scan|Non-credentialed scan|Ping sweep|Banner grab only|Credentials let the scanner inspect the system internally.
+4.3|M|A non-credentialed scan best represents:|The view of an external attacker|An administrator's view|A code review|A configuration audit|It sees only what is exposed.
+4.3|M|CVSS is used to:|Score the severity of vulnerabilities|Uniquely identify vulnerabilities|Encrypt traffic|Store logs|CVSS = 0–10 severity score.
+4.3|M|CVE provides:|A unique identifier for publicly known vulnerabilities|A severity score|A patch|A firewall rule|e.g., CVE-2021-44228.
+4.3|S|Two vulnerabilities have the same CVSS 9.8, but one is on an internet-facing server and the other on an isolated lab box. Prioritize based on:|Environmental factors and exposure|Alphabetical order|Discovery date only|Vendor name|Context adjusts priority.
+4.3|S|After patching, the team runs the scanner again to confirm the fix. This is:|Rescanning/validation|Enumeration|Exception handling|Responsible disclosure|Validation confirms remediation.
+4.3|S|A critical system can't be patched for 90 days due to vendor certification. Management formally approves the risk with an end date. This is:|Exception/exemption|Transference|Rescanning|False negative|Documented exception with compensating controls.
+4.3|S|A company pays independent researchers for reporting vulnerabilities in its app. This is:|Bug bounty program|Penetration test contract|Red team exercise|Threat hunting|Bug bounties reward responsible disclosure.
+4.3|M|An industry group that shares threat intelligence among members, such as financial institutions, is a(n):|ISAC|CERT for one company|CASB|SOAR|Information Sharing and Analysis Center.
+4.3|M|Threat intelligence gathered from public sources like social media and news is:|OSINT|Proprietary feed|Dark web only|Classified|Open-source intelligence.
+4.3|S|Researchers monitor criminal forums for leaked company credentials. Source type?|Dark web intelligence|Vendor bulletin|Internal audit|CASB logs|Dark web monitoring.
+4.3|S|Testing a running web application by sending crafted requests is:|Dynamic analysis (DAST)|Static analysis|Code signing|Package monitoring|DAST tests the running app.
+4.3|S|Developers want alerts when a third-party library they use gets a new CVE. Approach?|Package/dependency monitoring (SCA)|Full-disk encryption|Legal hold|Code signing|Track vulnerabilities in dependencies.
+4.3|S|A vulnerability can't be patched, so the team blocks the vulnerable port at the firewall and adds IPS signatures. This is:|Compensating controls|Risk transference|False positive tuning|Decommissioning|Alternative controls reduce risk.
+4.3|M|Cyber insurance as a vulnerability response is:|Risk transference|Risk avoidance|Remediation|Validation|Insurance shifts financial impact.
+4.3|M|Organizations' tolerance for unremediated vulnerabilities is called:|Risk tolerance|Exposure factor|CVSS base score|ARO|Determines acceptable residual risk.
+4.3|S|A pentester, authorized under rules of engagement, exploits a vulnerability to prove impact. How does this differ from a vulnerability scan?|It actively exploits to validate real impact|It only lists CVEs|It's always passive|It requires no authorization|Pentests exploit; scans identify.
+4.4|M|A SIEM's core value is:|Aggregating and correlating logs to generate alerts|Encrypting disks|Blocking all malware|Issuing certificates|Correlation across sources.
+4.4|S|The SOC is overwhelmed by alerts from a rule that fires on routine admin activity. Best action?|Tune the alert to reduce false positives|Disable the SIEM|Ignore all alerts from that source forever|Add more analysts only|Alert tuning improves signal.
+4.4|M|SCAP is used to:|Automate vulnerability and compliance checks using standardized formats|Encrypt email|Route WAN traffic|Sign code|Security Content Automation Protocol.
+4.4|S|Analysts need to know which internal hosts sent the most data to external IPs last week, without full packet content. Best source?|NetFlow|Full packet capture|Antivirus logs|Syslog from printers|NetFlow summarizes flows.
+4.4|M|SNMP traps are:|Unsolicited alerts sent from devices to a management station|Requests from the manager|Encrypted backups|Honeypots|Devices push notifications on events.
+4.4|M|A monitoring agent installed on endpoints versus agentless monitoring differs in that agents:|Provide deeper local visibility but require installation and maintenance|Require no software|Can't see processes|Only scan networks|Trade-off of depth vs overhead.
+4.4|S|Logs must be retained for one year for compliance, but the SIEM keeps 30 days hot. Solution?|Archive older logs to cheaper storage|Delete after 30 days|Print them|Disable logging|Archiving meets retention cost-effectively.
+4.4|S|DLP detects an employee uploading a spreadsheet of SSNs to personal cloud storage and blocks it. Tool category?|Data loss prevention|SIEM|NetFlow|SCAP|DLP enforces data movement policies.
+4.4|M|Which tool correlates telemetry across endpoint, network, cloud and email into unified detections?|XDR|EDR|NetFlow|Antivirus|Extended Detection and Response.
+4.4|S|A host shows suspicious process behavior; the analyst wants to isolate it remotely and pull a process tree. Tool?|EDR|NetFlow collector|Vulnerability scanner|CASB|EDR provides endpoint visibility and response.
+4.4|M|Comparing systems to CIS or vendor benchmarks is used for:|Configuration compliance assessment|Malware sandboxing|Certificate issuance|Load balancing|Benchmarks define secure configuration.
+4.4|S|A SIEM alert triggers automatic quarantine of the endpoint. This alert response is:|Quarantine|Archiving|Rescanning|Attestation|Response actions contain threats.
+4.4|M|Log aggregation means:|Collecting logs from many sources into a central location|Deleting duplicate logs|Encrypting logs only|Printing logs|Centralization enables correlation.
+4.5|M|The rule usually placed at the bottom of a firewall ACL is:|Implicit deny all|Allow all|Allow DNS|Log nothing|Anything not explicitly allowed is denied.
+4.5|S|Firewall rules: 1) allow any to web server port 443; 2) deny 203.0.113.5 any. Traffic from 203.0.113.5 to the web server on 443 is:|Allowed, because rule 1 matches first|Denied by rule 2|Dropped by implicit deny|Logged and quarantined|Rules process top-down; first match wins.
+4.5|M|Signature-based IDS is limited because it:|Can't detect unknown (zero-day) attacks|Generates no alerts|Can't detect known malware|Requires machine learning|It needs a known pattern.
+4.5|M|Anomaly-based IDS's main drawback is:|Higher false positives|Inability to detect novel attacks|No baseline needed|It only works offline|Deviations from baseline aren't always malicious.
+4.5|S|Employees must be blocked from gambling and malware sites even when working from home. Best approach?|Agent-based web filtering|Centralized proxy only on-prem|Port security|NetFlow|Agents enforce off-network.
+4.5|S|An organization blocks resolution of known malicious domains for all clients. Control?|DNS filtering|SPF|WAF|NAT|Filtering at DNS stops connections early.
+4.5|M|SPF allows a domain owner to:|Specify which mail servers may send for the domain|Sign message content|Encrypt email|Set policy for failures and reports|SPF lists authorized sending IPs.
+4.5|M|DKIM provides:|A cryptographic signature verifying the email wasn't altered and came from the domain|A list of authorized IPs|Policy for failures|Encryption at rest|DKIM signs headers/body.
+4.5|S|Spoofed email using the company's domain keeps reaching customers. The company wants receivers to reject failures and send reports. Implement:|DMARC with p=reject|SPF only|DKIM only|S/MIME|DMARC sets policy and reporting on top of SPF/DKIM.
+4.5|S|Critical system files on a web server must generate alerts if modified. Tool?|File integrity monitoring|DLP|NetFlow|Web filter|FIM detects unauthorized changes.
+4.5|S|Before a laptop joins the network, its patch level and AV status are checked; noncompliant devices go to a remediation VLAN. Tool?|NAC|PAM|DLP|SIEM|NAC enforces posture at admission.
+4.5|S|A user who normally downloads 50 MB per day suddenly downloads 30 GB from the file server. Which tool is best at detecting this?|UEBA|Signature IDS|SPF|Code signing|User behavior analytics spots deviations.
+4.5|M|SELinux provides:|Mandatory access control on Linux|Email authentication|Wireless encryption|Disk wiping|Enforces label-based policies.
+4.5|S|Admins still use Telnet to manage routers. Best replacement?|SSH|FTP|HTTP|SNMPv1|SSH encrypts management sessions.
+4.5|S|A web server still accepts HTTP on port 80 for login pages. Best fix?|Redirect to HTTPS on 443 and enable HSTS|Use FTP|Use port 8080|Disable TLS|Encrypt in transit.
+4.5|S|Directory queries carry credentials in cleartext over port 389. Best fix?|Use LDAPS on 636|Use SNMP|Use TFTP|Disable Kerberos|LDAPS encrypts LDAP.
+4.5|S|Network monitoring uses SNMPv2c community strings. Best upgrade?|SNMPv3|SNMPv1|Telnet|NetBIOS|v3 adds authentication and encryption.
+4.5|M|Which port does RDP use by default?|3389|22|443|445|RDP = TCP 3389.
+4.5|M|Which port is used by SMB?|445|139 only for HTTPS|25|3306|SMB over TCP 445.
+4.5|M|Syslog traditionally uses port:|514|161|443|1433|Syslog UDP 514; TLS 6514.
+4.5|S|Admins need secure file transfers to replace FTP, using an existing SSH infrastructure. Best protocol?|SFTP|FTPS|TFTP|SMB 1.0|SFTP runs over SSH port 22.
+4.5|M|DNSSEC provides:|Integrity and authenticity of DNS records|Confidentiality of DNS queries|Faster DNS|Load balancing|It signs records; doesn't encrypt.
+4.5|S|A screened subnet hosts the company mail relay. Which firewall rule is appropriate?|Allow inbound TCP 25 to the relay only|Allow all inbound to the LAN|Allow inbound RDP from any|Deny all to the DMZ including mail|Open only required ports to specific hosts.
+4.5|M|URL scanning and reputation-based blocking are features of:|Web filtering|Port security|Key escrow|SNMP|Filters evaluate destination reputation.
+4.6|S|A new hire needs access on day one, and a departing employee's access must end at termination. Which processes cover this?|Provisioning and de-provisioning|Federation and SSO|Attestation and auditing|Key rotation|Lifecycle management of accounts.
+4.6|S|Users log in once and access email, HR and CRM without re-authenticating. This is:|Single sign-on|MFA|Federation between two companies only|Password vaulting|SSO reduces repeated logins.
+4.6|S|A university's students access a partner library's portal using their own university credentials. This is:|Federation|Local accounts|PAM|Rule-based access|Trust between separate organizations.
+4.6|M|SAML uses which format to exchange assertions?|XML|JSON Web Tokens only|YAML|CSV|SAML assertions are XML.
+4.6|S|A mobile app wants to access a user's Google Calendar without receiving the user's password. Protocol?|OAuth|LDAP|RADIUS|Kerberos|OAuth delegates authorization via tokens.
+4.6|M|OpenID Connect adds what to OAuth 2.0?|An authentication (identity) layer|Encryption at rest|Network access control|Password vaulting|OIDC provides ID tokens.
+4.6|M|Which access control model uses security labels and clearances enforced by the system?|MAC|DAC|RBAC|ABAC|Mandatory access control.
+4.6|M|Under DAC, who determines access to a file?|The data owner|The system administrator only|Classification labels|A time-of-day rule|Discretionary = owner's discretion.
+4.6|S|All nurses get the same EHR permissions because of their job function. Model?|RBAC|MAC|DAC|Rule-based|Role-based access.
+4.6|S|Access is granted only if the user is in Finance, on a managed device, in Canada, during business hours. Model?|ABAC|RBAC|DAC|MAC|Attribute-based policies combine multiple attributes.
+4.6|S|Contractors can only log in between 8 AM and 6 PM. This is:|Time-of-day restriction (rule-based)|MAC|Federation|Attestation|Rules based on conditions.
+4.6|S|Each quarter, managers review and confirm their staff's access rights. This is:|Access attestation/recertification|Provisioning|Federation|Identity proofing|Periodic review prevents privilege creep.
+4.6|S|Before issuing credentials, the bank verifies a new customer's government ID. This is:|Identity proofing|Federation|Authorization|Accounting|Confirming a person is who they claim.
+4.6|S|A login requires a password and a security question. Is this MFA?|No, both are something you know|Yes, two factors|Yes, because the question changes|Only if over TLS|Same factor type twice isn't MFA.
+4.6|S|A login requires a password and a code from an authenticator app. Factors?|Something you know and something you have|Two things you know|Something you are and something you know|Somewhere you are and something you have|App on a phone = possession.
+4.6|M|A fingerprint is which factor?|Something you are|Something you have|Something you know|Somewhere you are|Biometrics = inherence.
+4.6|S|Access is denied when login originates outside the corporate geofence. Factor used?|Somewhere you are|Something you have|Something you know|Something you are|Location factor.
+4.6|M|In biometrics, the point where FAR equals FRR is the:|Crossover error rate|False acceptance rate|Failure to enroll rate|Threshold of entropy|Lower CER = more accurate.
+4.6|M|A high false acceptance rate in biometrics means:|Unauthorized users are accepted (security risk)|Legitimate users are rejected|The system is too strict|Enrollment failed|FAR is the security-critical error.
+4.6|M|FIDO2 security keys support:|Phishing-resistant passwordless authentication|Password reuse|SMS codes only|Plaintext credentials|Public-key based auth bound to origin.
+4.6|M|Current password best practice emphasizes:|Longer passphrases and checking against breached lists over forced complexity rotation|Changing passwords every 7 days|8-character maximum|Writing passwords on monitors|Length beats complexity.
+4.6|S|Admins check out the domain admin password from a vault, which is rotated after each use and sessions are recorded. Solution?|Privileged access management|NAC|DLP|SSO|PAM controls privileged accounts.
+4.6|S|An engineer receives admin rights only for the two-hour change window, then they are revoked automatically. This is:|Just-in-time permissions|Standing privileges|Role explosion|Federation|JIT reduces standing privilege.
+4.6|M|Credentials that are generated for a single session and then expire are:|Ephemeral credentials|Shared credentials|Default credentials|Static keys|Short-lived credentials reduce exposure.
+4.6|S|A help desk needs to ensure admins can't use the same privileged password indefinitely. Feature?|Password vaulting with automatic rotation|Password hints|Longer screen lock|Guest accounts|PAM vaulting rotates secrets.
+4.6|M|Which protocol is commonly used for directory lookups in identity systems?|LDAP|SNMP|SMTP|SIP|LDAP queries directories like AD.
+4.6|S|A company's IAM must work across cloud apps from multiple vendors using standard protocols. Concern?|Interoperability|Data sovereignty|Degaussing|Fail-open|Standards like SAML/OIDC/SCIM enable interoperability.
+4.6|S|Users accumulate permissions as they change roles over years. This problem is:|Privilege creep|Least privilege|Separation of duties|Job rotation|Fix with attestation and de-provisioning.
+4.7|S|New hires automatically get accounts, groups, and a laptop ticket from an HR system trigger. Benefit?|Efficiency and consistent provisioning|Increased technical debt|Single point of failure eliminated entirely|No need for policy|Automation speeds and standardizes.
+4.7|M|A key risk of heavy automation is:|A single point of failure and complexity|Slower reaction time|Inconsistent configurations|More manual errors|If automation breaks, everything breaks.
+4.7|S|Guard rails in cloud automation prevent developers from deploying public databases. This use case is:|Enforcing baselines with guard rails|Escalation|Ticket creation|Threat hunting|Guard rails block noncompliant actions.
+4.7|M|SOAR platforms primarily:|Automate response playbooks across tools|Store certificates|Replace firewalls|Encrypt disks|Orchestration and automated response.
+4.7|S|A phishing report automatically triggers URL detonation, mailbox search and deletion of matching emails. Technology?|SOAR playbook|NetFlow|SCAP|DLP|Automated orchestration.
+4.7|M|Automation acting as a "workforce multiplier" means:|Fewer analysts can handle more work|More staff are needed|Response is slower|Alerts are ignored|Automation scales staff capacity.
+4.7|M|Quick, unmaintained automation scripts that later become hard to support create:|Technical debt|Guard rails|Baselines|Attestation|Shortcuts accrue future cost.
+4.7|S|CI pipeline automatically runs security tests on every commit. Use case?|Continuous integration and testing|Ticket escalation|Decommissioning|Legal hold|Shift-left security.
+4.7|S|A critical alert unacknowledged for 15 minutes automatically pages the on-call manager. Use case?|Escalation|Enabling services|Provisioning|Guard rails|Automated escalation.
+4.7|M|Integrating tools through APIs supports automation by:|Allowing systems to exchange data and trigger actions|Removing all need for logging|Replacing encryption|Eliminating policies|APIs connect the toolchain.
+4.8|M|Per CompTIA, which incident response phase comes immediately after detection?|Analysis|Containment|Eradication|Recovery|Preparation → Detection → Analysis → Containment → Eradication → Recovery → Lessons learned.
+4.8|S|Ransomware is spreading; the analyst disconnects affected VLANs from the core switch. Phase?|Containment|Eradication|Recovery|Lessons learned|Stop the spread first.
+4.8|S|After containment, the team removes malware and closes the exploited vulnerability. Phase?|Eradication|Recovery|Preparation|Analysis|Eradication removes the root cause.
+4.8|S|Systems are restored from clean backups and monitored before returning to production. Phase?|Recovery|Eradication|Containment|Detection|Recovery returns to normal operations.
+4.8|S|Two weeks after an incident, the team meets to identify what went wrong and update the playbook. Phase?|Lessons learned|Preparation|Analysis|Containment|Post-incident review.
+4.8|S|Creating playbooks, training staff and deploying logging before any incident is:|Preparation|Detection|Recovery|Lessons learned|Preparation happens first.
+4.8|S|Analysts proactively search logs for signs of a known APT's techniques without any alert. This is:|Threat hunting|Incident containment|Tabletop exercise|Rescanning|Hunting assumes compromise and seeks it.
+4.8|M|Identifying the underlying cause of an incident to prevent recurrence is:|Root cause analysis|Legal hold|Containment|Triage|RCA feeds lessons learned.
+4.8|S|Litigation is expected; legal instructs IT to stop deleting relevant emails. This is a:|Legal hold|Chain of custody|E-discovery|Data retention purge|Legal hold preserves potential evidence.
+4.8|S|A forensic analyst records every person who handled a seized drive, with dates and signatures. This is:|Chain of custody|Legal hold|Preservation only|Acquisition|Documented handling proves evidence integrity.
+4.8|S|Evidence was imaged and hashed, but there is no record of who handled the drive between seizure and the lab. The defense challenges it. What is missing?|Chain of custody documentation|Order of volatility|Legal hold notice|Backout plan|Gaps in custody undermine admissibility.
+4.8|M|According to order of volatility, which should be collected first?|CPU registers and cache|RAM|Disk|Archived backups|Most volatile first: registers/cache, then RAM.
+4.8|S|An analyst arrives at a live compromised server. Collect which first?|Memory (RAM) contents|Disk image|Remote syslog|Backup tapes|RAM is lost on power-off (registers/cache are rarely practical).
+4.8|M|Which is the LEAST volatile data source?|Archival backups|RAM|Swap file|Running processes|Backups persist longest.
+4.8|S|Before analysis, the investigator computes SHA-256 of the original drive and the image. Purpose?|Prove the image is an exact, unaltered copy|Encrypt the evidence|Compress the image|Remove malware|Matching hashes verify integrity.
+4.8|M|Searching, collecting and producing electronic records for legal proceedings is:|E-discovery|Threat hunting|Root cause analysis|Data masking|Electronic discovery.
+4.8|S|The IR team conducts a discussion-based walkthrough of a ransomware scenario with executives. This is a:|Tabletop exercise|Simulation|Penetration test|Failover test|Tabletops validate plans through discussion.
+4.8|S|A realistic exercise where the red team actually launches phishing and the blue team responds live is a:|Simulation|Tabletop|Walkthrough review|Audit|Simulations involve hands-on activity.
+4.8|M|Forensic analysis should be performed on:|A verified copy (image) of the evidence|The original drive|A live production server|An unhashed export|Preserve the original.
+4.8|S|During analysis the team classifies the incident severity and decides who to notify. This activity is:|Triage within analysis|Eradication|Recovery|Lessons learned|Triage prioritizes incidents.
+4.8|M|Incident response training is important because:|Staff need to know roles and procedures before an incident|It replaces playbooks|It eliminates the need for containment|It is only for executives|Prepared people respond faster.
+4.8|S|A forensic report is written summarizing findings, timeline and methods for management and legal. This is:|Reporting|Acquisition|Preservation|Legal hold|Reporting communicates outcomes.
+4.8|M|Keeping evidence in a secure, unaltered state (write blockers, sealed bags) is:|Preservation|E-discovery|Root cause analysis|Attestation|Preservation protects integrity.
+4.9|S|An analyst needs to see the exact payload a compromised host sent to a C2 server. Best data source?|Packet capture|NetFlow|Firewall allow logs|Vulnerability scan|Only PCAP contains full content.
+4.9|S|To determine which user logged into a Windows server at 2 AM, check:|Windows Security event logs|NetFlow records|Web proxy logs|DNS logs|Authentication events are in OS security logs.
+4.9|S|The analyst wants to know if a blocked outbound connection to a malicious IP was attempted. Best source?|Firewall logs|Application logs|Vulnerability scan|Certificate logs|Firewall logs record allowed/denied connections.
+4.9|S|An IPS alert shows SQL injection attempts against the web app. To confirm whether queries succeeded, check:|Application/web server and database logs|Badge reader logs|NetFlow only|Printer logs|App logs show how requests were handled.
+4.9|S|An email's true sending server must be identified. Best source?|Email headers (metadata)|Firewall rule base|CVSS score|Asset inventory|Headers contain routing data.
+4.9|S|A document claims to be written in 2019, but the analyst suspects it was created recently. Check:|File metadata|NetFlow|SNMP traps|SPF records|Metadata includes creation/modification times.
+4.9|S|The CISO wants a real-time view of open critical vulnerabilities and incidents trending over time. Best source?|Dashboards|Packet captures|Raw syslog|Badge logs|Dashboards summarize for oversight.
+4.9|S|An endpoint log shows a process launched by a user downloading a file from an unusual domain. Which log type is this?|Endpoint log|Network log|Firewall log|IPS log|Endpoint/EDR logs record process activity.
+4.9|S|A vulnerability scan report showed the exploited server was missing a patch for 60 days. How does this support the investigation?|It explains the likely entry vector and timeline|It proves who the attacker was|It replaces chain of custody|It shows the payload content|Scan data contextualizes the breach.
+4.9|S|An analyst correlates VPN logs with badge access to show a user was physically in the office while their VPN account was active from overseas. This indicates:|Compromised credentials|Normal remote work|False positive in badge logs|Shadow IT|Conflicting sources reveal misuse.
+4.9|M|Which data source records communications metadata such as source, destination, ports and byte counts but not payload?|NetFlow|Packet capture|Memory dump|Disk image|Flow data is metadata.
+4.9|S|Automated weekly reports show failed logins rising steadily on the VPN. This data source supports:|Identifying a trend such as an ongoing brute-force campaign|Proving malware family|Showing packet payloads|Recovering deleted files|Automated reports reveal patterns.
+4.9|S|An analyst checks the OS-specific security log on a Linux server for sudo usage. Which file is typical?|/var/log/auth.log (or secure)|/etc/passwd|/var/www/html|/boot/grub|Linux authentication events.
+4.9|S|An IDS log shows the same signature hits at 03:00 daily from a backup server. Most likely?|A benign process triggering a false positive to tune|An APT|A worm outbreak|Impossible travel|Recurring predictable hits suggest a tuning need.
+4.1|S|A kiosk must only run a single browser application and nothing else. Best technique?|Application allow listing (kiosk mode)|Antivirus|Sandboxing user files|DNS filtering|Restrict to approved application.
+4.4|M|Antivirus that relies on signatures is least effective against:|Polymorphic or new malware|Known worms|Known trojans|EICAR test file|Signatures need prior knowledge.
+4.5|S|Unauthorized devices keep connecting to switch ports in a lobby. Quick switch-level control?|Port security limiting MAC addresses / disabling unused ports|SPF records|DKIM|SAML|Port security restricts devices per port.
+4.6|S|A user can create purchase orders but not approve them. This principle is:|Separation of duties|Least privilege only|Job rotation|Federation|Splitting critical tasks prevents fraud.
+4.8|S|During containment, the team must decide whether to power off an infected server. Concern?|Losing volatile evidence in RAM|Losing the backup|Breaking the CRL|Violating SPF|Capture memory before shutting down.
+4.4|S|Logs from different systems show inconsistent timestamps, making correlation difficult. Fix?|Synchronize clocks with NTP|Increase log size|Disable logging on some systems|Use TFTP|Accurate timestamps are essential.
+4.3|S|A new web server isn't in the scanner's target list and is never assessed. What process failed?|Asset inventory feeding vulnerability management|CVSS scoring|Rescanning|Responsible disclosure|You can't scan what you don't know exists.
+4.6|M|Kerberos authentication relies on:|Tickets issued by a KDC and synchronized time|SMS codes|Community strings|Plaintext passwords over the network|Clock skew breaks Kerberos.
+4.6|M|RADIUS vs TACACS+: TACACS+ is preferred for device administration because it:|Encrypts the entire payload and separates AAA functions|Uses UDP|Only encrypts the password|Is a Microsoft protocol|TACACS+ (TCP 49) is granular for admin commands.

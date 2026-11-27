@@ -1,0 +1,117 @@
+# Domain 5 — Security Program Management and Oversight
+5.1|S|A document states "All workstations must use AES-256 full-disk encryption and 14-character minimum passwords." This is a:|Standard|Policy|Guideline|Procedure|Specific, measurable, mandatory requirement.
+5.1|S|A document states "The organization will protect the confidentiality of customer data." This is a:|Policy|Standard|Procedure|Guideline|High-level statement of intent.
+5.1|S|A document lists steps 1-12 to onboard a new employee's accounts. This is a:|Procedure|Standard|Policy|Guideline|Step-by-step instructions.
+5.1|S|A document recommends, but doesn't require, using a password manager. This is a:|Guideline|Standard|Policy|Procedure|Guidelines are advisory.
+5.1|M|Which governance document is NOT mandatory?|Guideline|Policy|Standard|Procedure|Only guidelines are optional.
+5.1|S|An employee is fired for running a crypto miner on a work laptop. Which policy did they likely violate?|Acceptable use policy|Data retention policy|Change management policy|Business continuity policy|AUP defines permitted use of company resources.
+5.1|M|A step-by-step guide for handling a specific incident type, such as phishing, is a:|Playbook|Guideline|Standard|MOU|Playbooks are procedural responses.
+5.1|S|A new state privacy law forces the company to update its data handling policies. This is an example of:|External regulatory consideration|Internal monitoring|Change advisory board|Gap tolerance|External considerations drive governance.
+5.1|M|Who is ultimately accountable for a dataset and decides its classification?|Data owner|Data custodian|Data processor|Data subject|Owners (senior business leaders) are accountable.
+5.1|S|IT staff perform backups, apply encryption and manage access per the owner's decisions. Role?|Data custodian|Data owner|Data controller|Data subject|Custodians handle day-to-day protection.
+5.1|S|Under GDPR, a retailer decides why and how customer data is processed. Role?|Controller|Processor|Custodian|Subject|The controller determines purposes and means.
+5.1|S|A payroll vendor processes employee data on behalf of a company. Vendor's role?|Processor|Controller|Owner|Data subject|Processors act on the controller's instructions.
+5.1|M|The individual whose personal data is being processed is the:|Data subject|Data controller|Data steward|Data custodian|e.g., the customer.
+5.1|M|A data steward is primarily responsible for:|Data quality and metadata accuracy|Physical destruction|Legal accountability|Breach notification to regulators|Stewards ensure data is accurate and well-defined.
+5.1|S|A large multinational has each business unit set its own security policies. Governance structure?|Decentralized|Centralized|Federated SSO|Matrix risk|Decentralized governance distributes authority.
+5.1|M|A software development lifecycle (SDLC) policy helps ensure:|Security is integrated into each phase of development|Backups are offsite|Vendors are audited|Only guidelines apply|Security built in from design onward.
+5.1|M|Policies should be reviewed:|Periodically and when major changes occur|Never once approved|Only after a breach|Only by IT|Monitoring and revision keep them current.
+5.1|S|A board-level committee oversees cybersecurity strategy and receives quarterly risk reports. This is part of:|Governance structure|Incident containment|Vulnerability scanning|Change implementation|Boards and committees provide oversight.
+5.1|M|Offboarding procedures should include:|Revoking access and recovering company assets|Granting extra access|Deleting the HR record immediately|Sharing passwords with the manager|Prevent orphaned accounts.
+5.1|S|Which document type would describe the organization's approach to restoring operations after a hurricane?|Disaster recovery policy/plan|AUP|Password standard|Code of conduct|DR covers restoration of IT after disasters.
+5.2|S|A server is worth $50,000 and a flood would destroy 60% of it. What is the SLE?|$30,000|$50,000|$20,000|$83,333|SLE = AV × EF = 50,000 × 0.6.
+5.2|S|SLE is $15,000 and the event occurs twice per year. What is the ALE?|$30,000|$7,500|$15,000|$45,000|ALE = SLE × ARO = 15,000 × 2. Multiply, don't divide.
+5.2|S|A risk occurs once every 4 years. What is the ARO?|0.25|4|0.4|1|ARO = 1/4.
+5.2|S|SLE is $40,000 and the event happens once every 5 years. ALE?|$8,000|$200,000|$40,000|$5,000|40,000 × 0.2.
+5.2|S|An asset worth $200,000 has an EF of 25% and ARO of 0.5. ALE?|$25,000|$50,000|$100,000|$12,500|SLE 50,000 × 0.5.
+5.2|S|ALE is $12,000 and ARO is 3. What is the SLE?|$4,000|$36,000|$12,000|$3,000|SLE = ALE ÷ ARO.
+5.2|S|A control costs $20,000 per year and reduces ALE from $50,000 to $10,000. Is it justified financially?|Yes, it saves $40,000 in expected loss for $20,000|No, it costs more than it saves|Only if ARO is 0|Cannot be determined|Value = (50k-10k) - 20k = $20k net benefit.
+5.2|M|Exposure factor represents:|The percentage of asset value lost in an incident|How often an event occurs|Annual loss in dollars|Asset value|EF is 0–100%.
+5.2|S|The company buys cyber insurance to cover ransomware losses. Risk response?|Transfer|Accept|Avoid|Mitigate|Insurance shifts financial impact.
+5.2|S|A company stops offering an online payment feature because the risk is too high. Response?|Avoid|Transfer|Accept|Mitigate|Eliminating the activity avoids the risk.
+5.2|S|Management signs off that a low-impact risk will be monitored but not fixed because remediation cost exceeds the loss. Response?|Accept|Avoid|Transfer|Mitigate|Formal acceptance of residual risk.
+5.2|S|MFA is deployed to reduce the likelihood of account takeover. Response?|Mitigate|Accept|Transfer|Avoid|Controls reduce likelihood or impact.
+5.2|M|A document tracking identified risks, owners, ratings and treatments is a:|Risk register|BIA|SLA|Playbook|Central record of risks.
+5.2|M|Metrics that warn of increasing risk exposure, such as unpatched critical systems count, are:|Key risk indicators|Key performance indicators only|CVSS scores|SLEs|KRIs signal changing risk.
+5.2|M|The amount of risk an organization is willing to pursue to achieve objectives is:|Risk appetite|Risk tolerance|Residual risk|Inherent risk|Appetite = broad willingness.
+5.2|M|The acceptable variation around risk appetite for a specific objective is:|Risk tolerance|Risk appetite|Risk threshold of zero|Exposure factor|Tolerance = acceptable deviation.
+5.2|S|A startup aggressively adopts new tech accepting higher risk for growth. Its risk appetite is:|Expansionary|Conservative|Neutral|Avoidant|Expansionary appetite accepts more risk.
+5.2|S|A bank accepts very little risk and prioritizes stability. Its appetite is:|Conservative|Expansionary|Neutral|Aggressive|Conservative = low risk.
+5.2|M|Rating risks as high/medium/low using a heat map is:|Qualitative analysis|Quantitative analysis|SLE calculation|Monte Carlo only|Qualitative uses relative ratings.
+5.2|M|Using dollar values like SLE and ALE is:|Quantitative analysis|Qualitative analysis|Gap analysis|Attestation|Quantitative = numeric/monetary.
+5.2|S|Business leaders determine the payroll system must be restored within 8 hours. This is the:|RTO|RPO|MTBF|MTTR|Recovery Time Objective.
+5.2|S|The business can tolerate losing at most 1 hour of order data. This is the:|RPO|RTO|MTTR|ALE|Recovery Point Objective = acceptable data loss.
+5.2|S|Backups run every 24 hours but the RPO is 4 hours. What is the issue?|Backup frequency doesn't meet the RPO|RTO is too long|MTBF is too high|ALE is miscalculated|More frequent backups or replication needed.
+5.2|M|Mean time between failures (MTBF) measures:|Average operating time between failures (higher is better)|Average time to repair|Maximum data loss|Downtime allowed|Reliability metric.
+5.2|M|Mean time to repair (MTTR) measures:|Average time to restore a failed component (lower is better)|Time between failures|Data loss tolerance|Annual cost of loss|Maintainability metric.
+5.2|M|A business impact analysis primarily identifies:|Critical functions and the impact of their disruption|Network vulnerabilities|Firewall rules|Employee training needs|BIA drives RTO/RPO.
+5.2|M|Risk remaining after controls are applied is:|Residual risk|Inherent risk|Risk appetite|Exposure factor|Inherent − controls = residual.
+5.2|S|A risk assessment is triggered immediately after a major acquisition. Assessment type?|Ad hoc|Recurring|Continuous|Scheduled annual|Event-driven, outside the regular cycle.
+5.2|M|Assigning each risk in the register to an accountable person defines the:|Risk owner|Data custodian|Processor|Auditor|Owners are accountable for treatment.
+5.2|S|A risk's likelihood is "high" and impact "high" on the matrix. Next step typically?|Prioritize treatment and assign an owner|Ignore it|Transfer automatically|Delete from register|High/high risks get immediate attention.
+5.2|M|Inherent risk is:|Risk before any controls are applied|Risk after controls|Risk the board accepts|Insurance coverage|Raw exposure.
+5.2|M|A risk threshold is:|The level at which a risk requires action or escalation|The ARO value|The exposure factor|The cost of insurance|Thresholds trigger responses.
+5.3|S|A contract allows the company to inspect the cloud vendor's security practices on demand. Clause?|Right-to-audit|Non-compete|Indemnification|Force majeure|Right to audit supports vendor assessment.
+5.3|S|An agreement guarantees 99.95% uptime with service credits if missed. This is a(n):|SLA|MOU|NDA|BPA|Measurable performance + penalties.
+5.3|S|Two universities sign a document expressing intent to collaborate on research, without binding obligations. This is a(n):|MOU|SLA|MSA|SOW|Memorandum of understanding = intent.
+5.3|S|An overarching contract with a consulting firm sets terms for all future projects; each project gets its own detail document. The overarching contract is a(n):|MSA|SOW|SLA|NDA|Master service agreement.
+5.3|S|A document defines deliverables, timeline and price for a specific pentest engagement. This is a(n):|SOW/work order|MSA|MOU|BPA|Statement of work covers a specific project.
+5.3|S|Two companies form a joint venture defining profit sharing and responsibilities. Agreement?|BPA|SLA|NDA|MOU|Business partners agreement.
+5.3|S|A contractor must not disclose the company's product roadmap. Agreement?|NDA|SLA|BPA|MOA|Non-disclosure agreement.
+5.3|M|A memorandum of agreement (MOA) differs from an MOU in that it is:|More formal, defining specific responsibilities|Never written|A performance metric|Only for vendors|MOA is typically more binding.
+5.3|S|Before signing, the company reviews the vendor's SOC 2 report, financials and breach history. This is:|Due diligence|Rules of engagement|Attestation by the subject|Legal hold|Due diligence evaluates vendors before selection.
+5.3|S|A procurement manager's spouse owns a bidding vendor. What issue must be addressed?|Conflict of interest|Data sovereignty|Supply chain malware|Right-to-audit|Conflicts of interest affect vendor selection.
+5.3|S|The company sends vendors a standardized set of security questions annually. This is a:|Vendor questionnaire|Penetration test|Tabletop|BIA|Questionnaires assess vendor posture.
+5.3|S|A pentest firm's contract specifies allowed IP ranges, testing hours and prohibited techniques. This is:|Rules of engagement|SLA|MOU|Right to audit|RoE defines scope and limits.
+5.3|S|The company analyzes where its network hardware components are manufactured and by whom. This is:|Supply chain analysis|Gap analysis|Root cause analysis|BIA|Understanding supplier risk.
+5.3|M|Ongoing review of a vendor's performance and security after onboarding is:|Vendor monitoring|Due diligence only|Rules of engagement|Decommissioning|Third-party risk is continuous.
+5.3|S|A vendor provides an independent auditor's report instead of allowing on-site audits. This is an example of:|Independent assessment|Rules of engagement|Self-attestation only|Conflict of interest|Third-party audits provide assurance.
+5.3|S|A vendor gets compromised and attackers use its VPN access to reach the company. Which TPRM area should have limited this?|Vendor access controls and monitoring|Data retention|AUP|Badge access|Third-party access should be least privilege and monitored.
+5.4|S|A retailer stores and processes credit card transactions. Which standard applies?|PCI DSS|HIPAA|FERPA|SOX|Cardholder data triggers PCI DSS.
+5.4|S|A US clinic handles patient health records. Regulation?|HIPAA|PCI DSS|GLBA|FERPA|Protected health information.
+5.4|S|A Montreal startup sells online to customers in France and Germany. Which regulation is most relevant to their customers' personal data?|GDPR|HIPAA|SOX|FERPA|GDPR applies to processing EU residents' data regardless of company location.
+5.4|S|A US publicly traded company must ensure integrity of financial reporting controls. Law?|SOX|GDPR|HIPAA|PCI DSS|Sarbanes-Oxley.
+5.4|S|A US bank must protect customers' nonpublic financial information. Law?|GLBA|FERPA|HIPAA|SOX|Gramm-Leach-Bliley.
+5.4|S|A US university must protect student grade records. Law?|FERPA|GLBA|HIPAA|PCI DSS|Family Educational Rights and Privacy Act.
+5.4|M|Under GDPR, controllers must generally notify the supervisory authority of a breach within:|72 hours|30 days|60 days|1 year|72 hours where feasible.
+5.4|S|A customer asks a company to delete all of their personal data. Which right is this?|Right to be forgotten (erasure)|Right to audit|Right of first refusal|Due care|GDPR erasure right.
+5.4|M|Consequences of non-compliance can include all EXCEPT:|Guaranteed improvement in security posture|Fines|Reputational damage|Loss of license|Non-compliance brings penalties, not benefits.
+5.4|M|Due care refers to:|Acting responsibly to protect assets on an ongoing basis|Researching vendors before contracts only|Paying insurance premiums|Ignoring minor risks|Due care = doing the right things; due diligence = investigating.
+5.4|S|Employees sign an annual statement confirming they read and will follow security policies. This is:|Acknowledgement/attestation|Legal hold|Risk transfer|Rules of engagement|Formal acknowledgement supports compliance.
+5.4|S|Compliance status is reported to the board quarterly by the internal team. This is:|Internal compliance reporting|External reporting|Pentesting|BIA|Internal reports to leadership.
+5.4|S|A company must file a report with a regulator about its compliance status. Type?|External compliance reporting|Internal reporting|Self-assessment only|Tabletop|External = to regulators or outside parties.
+5.4|M|A data inventory supports privacy compliance by:|Identifying what personal data is held, where and why|Encrypting all data automatically|Replacing consent|Eliminating retention needs|You can't protect what you don't know.
+5.4|M|PCI DSS is best described as:|An industry standard enforced through contracts with card brands|A federal law|A Canadian regulation|An EU directive|PCI is contractual, not government law.
+5.4|S|Compliance checks run automatically against cloud configurations and alert on drift. This is:|Automated compliance monitoring|External audit|Attestation|Due diligence|Automation supports continuous compliance.
+5.4|S|After a breach, a company loses a major contract because it failed required security clauses. Consequence type?|Contractual impact|Sanction from a regulator|Loss of license|Criminal penalty|Contracts can be terminated for non-compliance.
+5.4|M|Canada's federal private-sector privacy law is:|PIPEDA|HIPAA|GLBA|FISMA|Personal Information Protection and Electronic Documents Act.
+5.5|S|A pentester is given network diagrams, source code and credentials. Test type?|Known environment|Unknown environment|Partially known environment|Physical test|Formerly "white box".
+5.5|S|A pentester receives only the company name. Test type?|Unknown environment|Known environment|Partially known|Integrated|Formerly "black box".
+5.5|S|A tester gets a list of IP ranges and a standard user account but no architecture docs. Type?|Partially known environment|Known environment|Unknown environment|Defensive|Formerly "gray box".
+5.5|S|The tester searches LinkedIn, DNS records and job postings without touching company systems. This is:|Passive reconnaissance|Active reconnaissance|Exploitation|Pivoting|Passive recon avoids direct interaction.
+5.5|S|The tester runs Nmap against the company's public IPs. This is:|Active reconnaissance|Passive reconnaissance|OSINT only|Social engineering|Active recon touches the target.
+5.5|M|A red team performs:|Offensive testing simulating attackers|Defensive monitoring|Policy writing|Asset disposal|Red = offense; blue = defense.
+5.5|M|Red and blue teams collaborating to improve detection in real time is:|Integrated (purple) testing|Unknown environment|Passive recon|External audit|Purple teaming combines both.
+5.5|S|A tester attempts to enter the building by posing as a delivery driver. Test type?|Physical penetration test|Known environment network test|Vulnerability scan|Code review|Physical pentests test facility controls.
+5.5|S|A regulator's examiners review a bank's controls. Assessment type?|External regulatory examination|Internal self-assessment|Red team|Tabletop|Regulators perform examinations.
+5.5|S|The internal audit committee reviews IT controls and reports to the board. This is:|Internal audit|External audit|Regulatory examination|Bug bounty|Internal audit is independent of operations but inside the org.
+5.5|S|A company hires an independent CPA firm to issue a SOC 2 Type II report. This is:|Independent third-party audit|Internal self-assessment|Penetration test|Vendor questionnaire|External independent assurance.
+5.5|M|Attestation in audits means:|A formal statement by an auditor about the accuracy/effectiveness of controls|A firewall rule|A password policy|A backup type|The auditor attests to findings.
+5.5|S|A department completes a checklist evaluating its own compliance before the external audit. This is:|Self-assessment|Independent audit|Regulatory exam|Red team test|Internal self-assessments prepare for audits.
+5.5|S|During a pentest, the tester uses a compromised web server to reach internal hosts. This is:|Pivoting/lateral movement|Passive recon|Persistence only|Cleanup|Pivoting uses a foothold to go deeper.
+5.6|S|IT sends fake phishing emails and tracks who clicks, then provides targeted training. This is:|Phishing simulation campaign|Penetration test of the firewall|Vishing attack|Tabletop|Simulations measure and improve awareness.
+5.6|S|An employee reports a suspicious email using the "Report Phish" button. What should happen next?|Security analyzes it and responds, thanking the reporter|Ignore it|Discipline the employee|Forward it to all staff|Responding to reports reinforces the behavior.
+5.6|S|An employee notices a coworker copying large amounts of data to USB late at night and reports it. Training topic demonstrated?|Insider threat and anomalous behavior recognition|Password management|Physical fire safety|Clean desk only|Recognizing risky behavior.
+5.6|S|Remote workers are trained to lock screens, avoid public Wi-Fi without VPN and secure home routers. Topic?|Hybrid/remote work security|Change management|Rules of engagement|Data sovereignty|Remote work environment training.
+5.6|M|Training delivered at hire and then periodically afterward reflects:|Initial and recurring training|One-time training only|Annual audit|Legal hold|Awareness must be ongoing.
+5.6|S|Employees are taught not to plug in unknown USB drives or charging cables. Topic?|Removable media and cables|Password managers|SSO usage|Encryption algorithms|Malicious media and O.MG-style cables.
+5.6|S|Staff are reminded not to discuss project details in public spaces or post badge photos online. Topic?|Operational security (OPSEC)|Change management|Data retention|Fail-open design|OPSEC limits information leakage.
+5.6|M|Which metric best measures the effectiveness of a phishing awareness program over time?|Click rate and report rate trends|Number of firewalls|Disk encryption percentage|CVSS averages|Behavioral metrics show improvement.
+5.6|S|An employee accidentally emails a sensitive file to the wrong recipient. This is classified as:|Unintentional risky behavior|Malicious insider|Nation-state attack|Hacktivism|Training addresses unintentional risks too.
+5.6|S|A security team designs content, schedules modules and assigns training by role. This is:|Development and execution of the awareness program|Incident containment|Vendor monitoring|Gap analysis|Program development then execution.
+5.6|S|Employees are taught to recognize urgency, authority and unusual payment requests in emails. Topic?|Social engineering recognition|Code signing|Change approval|Backup rotation|Common SE indicators.
+5.6|M|Handbooks and policies provided to users as training resources fall under:|User guidance and training|Penetration testing|Risk transfer|Vendor assessment|Policy/handbook guidance.
+5.6|S|Users are trained to use passphrases and a password manager rather than reuse passwords. Topic?|Password management|Insider threat|OPSEC|Removable media|Password hygiene.
+5.6|S|After a simulation, the 5% of employees who clicked twice receive additional focused training. This reflects:|Reporting and targeted follow-up|Punitive termination policy|Risk avoidance|Vendor management|Use results to tailor training.
+5.2|S|A firm calculates that a breach would cost $2M, but the annual chance is 1%. ALE?|$20,000|$2,000,000|$200,000|$2,000|2,000,000 × 0.01.
+5.1|S|Which governance element would require that firewall changes follow CAB approval?|Change management policy|AUP|Information retention guideline|NDA|Policies set the requirement; procedures implement it.

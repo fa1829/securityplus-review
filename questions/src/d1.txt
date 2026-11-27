@@ -1,0 +1,62 @@
+# Format: objective|type(M=concept,S=scenario)|stem|CORRECT|wrong|wrong|wrong|explanation
+# Options are shuffled deterministically by tools/build.py
+1.1|M|Which control category describes a firewall ACL?|Technical|Managerial|Operational|Physical|ACLs are implemented by technology, so the category is technical.
+1.1|M|A company's acceptable use policy is best classified as which control type?|Directive|Detective|Corrective|Compensating|Policies tell people what to do: directive (category managerial).
+1.1|S|A legacy SCADA server cannot be patched, so the team places it on an isolated VLAN with strict ACLs. What type of control is the VLAN isolation?|Compensating|Corrective|Deterrent|Directive|It substitutes for the primary control (patching) that cannot be applied.
+1.1|S|After ransomware, the admin restores the file server from last night's backup. Which control type is the restore?|Corrective|Preventive|Detective|Deterrent|Corrective controls fix or reduce damage after an incident.
+1.1|M|A sign reading "Premises under 24/7 video surveillance" is primarily which control type?|Deterrent|Detective|Preventive|Corrective|The sign discourages the attempt; it detects nothing by itself.
+1.1|M|Security guards performing patrols fall into which control category?|Operational|Technical|Managerial|Directive|Controls executed by people day to day are operational.
+1.1|M|A periodic risk assessment performed by management is which control category?|Managerial|Operational|Technical|Physical|Risk assessments are administrative/managerial oversight.
+1.1|S|An IDS raises an alert when it sees a known exploit signature but does not block it. What control type is this?|Detective|Preventive|Corrective|Compensating|IDS identifies and alerts; IPS would be preventive.
+1.1|M|Bollards in front of a data center entrance are best described as:|Physical preventive|Technical detective|Operational deterrent|Managerial directive|Bollards physically stop vehicles.
+1.1|S|Auditors find that two-person approval cannot be implemented on a small team, so management adds a weekly log review of all wire transfers by an outside accountant. This is a:|Compensating control|Directive control|Deterrent control|Preventive control|An alternative control addressing the same risk when the primary is infeasible.
+1.2|M|Which mechanism provides non-repudiation for an email?|Digital signature with the sender's private key|Hash of the message|Encryption with the recipient's public key|TLS between mail servers|Only a private-key signature binds the message to one sender.
+1.2|M|In AAA, which component records what a user did after logging in?|Accounting|Authentication|Authorization|Attestation|Accounting tracks and logs activity.
+1.2|S|A firm compares its current controls against NIST CSF to find what is missing before an audit. This activity is a:|Gap analysis|Penetration test|Business impact analysis|Tabletop exercise|Gap analysis measures current state against a target framework.
+1.2|M|In a zero trust architecture, which component makes the access decision?|Policy Engine|Policy Enforcement Point|Implicit trust zone|Subject|The Policy Engine decides; the Policy Administrator relays; the PEP enforces.
+1.2|M|In zero trust, the gateway in the data path that allows or blocks a session is the:|Policy Enforcement Point|Policy Engine|Policy Administrator|Control plane|PEP sits in the data plane enforcing decisions.
+1.2|S|An attacker follows an employee through a secure door before it closes. Which physical control best prevents this?|Access control vestibule|Bollards|Badge reader alone|Security lighting|A vestibule (mantrap) allows only one person through at a time.
+1.2|S|The SOC places a file named Payroll_2026_FINAL.xlsx on a share; any access triggers an alert. This is a:|Honeyfile|Honeypot|Honeynet|Honeytoken|A decoy document that alerts on access is a honeyfile.
+1.2|S|Developers embed a fake AWS access key in a private repo; if it is ever used, an alert fires. This is a:|Honeytoken|Honeyfile|Honeypot|Sinkhole|A fake credential or data element is a honeytoken.
+1.2|M|A network of several decoy servers designed to study attacker behavior is a:|Honeynet|Honeypot|Honeyfile|DMZ|Multiple honeypots together form a honeynet.
+1.2|S|Researchers deploy a single fake SSH server on the internet to capture attacker commands. This is a:|Honeypot|Honeynet|Honeytoken|Jump server|One decoy system is a honeypot.
+1.2|M|Which CIA element is primarily supported by redundant power supplies and RAID?|Availability|Confidentiality|Integrity|Non-repudiation|Redundancy keeps services available.
+1.2|M|Which CIA element does hashing primarily protect?|Integrity|Confidentiality|Availability|Authentication|A changed hash reveals modified data.
+1.2|M|Authenticating a server to a client is most commonly done with:|A digital certificate|A shared password|A security question|A CAPTCHA|Systems prove identity with certificates.
+1.2|S|A motion-activated camera sensor that relies on detecting body heat is using which sensor type?|Infrared|Pressure|Ultrasonic|Microwave|Infrared detects heat signatures.
+1.3|S|A firewall change caused an outage and the team had no documented way to return to the previous config. What was missing?|Backout plan|Impact analysis|Maintenance window|Stakeholder list|A backout (rollback) plan defines how to reverse a failed change.
+1.3|M|Which group typically approves changes in a formal change management process?|Change Advisory Board|Incident response team|Data custodians|Help desk|The CAB reviews and approves changes.
+1.3|S|Before applying a database patch, the admin documents which applications depend on the DB and could be affected. This is part of:|Impact analysis|Backout planning|Version control|Allow listing|Impact analysis evaluates effects of the change.
+1.3|M|Scheduling a change for Sunday 2 AM to minimize business disruption uses a:|Maintenance window|Backout plan|Legal hold|Change freeze|Maintenance windows limit impact on operations.
+1.3|S|After a change is completed, network diagrams and runbooks are not updated, leading to confusion in a later incident. Which change management element was skipped?|Documentation updates|Test results|Approval|Ownership|Documentation must be updated after changes.
+1.3|M|Tracking every revision of configuration files so changes can be compared and reverted is:|Version control|Change approval|Allow listing|Asset tagging|Version control preserves history of changes.
+1.3|S|A change requires restarting a legacy service that has not been restarted in years. What should be considered most?|Dependencies and potential downtime|Key escrow|Data sovereignty|Risk transference|Technical implications include restarts, downtime and legacy dependencies.
+1.4|M|Which algorithm is symmetric?|AES|RSA|ECC|Diffie-Hellman|AES uses one shared key.
+1.4|M|Diffie-Hellman is used for:|Key exchange|Bulk encryption|Digital signatures only|Hashing|DH establishes a shared secret; it does not encrypt data itself.
+1.4|M|Which is best suited for encryption on low-power IoT devices?|ECC|RSA-4096|3DES|MD5|ECC gives equivalent strength with much smaller keys.
+1.4|S|Users report certificate revocation checks slow page loads and the privacy team dislikes clients contacting the CA. Best fix?|OCSP stapling|Larger CRL|Self-signed certificates|Wildcard certificate|The server attaches a signed OCSP response, removing client-to-CA queries.
+1.4|M|A file listing revoked certificate serial numbers published periodically by a CA is a:|CRL|CSR|OCSP responder|Root certificate|Certificate Revocation List.
+1.4|M|What do you send to a CA to obtain a certificate?|Certificate signing request|Private key|CRL|Key escrow agreement|The CSR contains your public key and identity info; the private key never leaves you.
+1.4|S|A company needs one certificate for www, mail and api subdomains of example.com. Cheapest single option?|Wildcard certificate|Self-signed root|Code-signing certificate|Separate EV certificates|*.example.com covers one level of subdomains (a SAN cert would also work).
+1.4|M|Which hardware stores keys on a laptop motherboard and supports measured boot?|TPM|HSM|Secure enclave on a server|KMS|TPM is the chip built into the device.
+1.4|S|A bank needs a dedicated, tamper-resistant appliance to generate and store thousands of keys for its payment systems. Best choice?|HSM|TPM|USB token|Password vault|HSMs are enterprise key-management appliances.
+1.4|M|Adding a unique random value to each password before hashing defends primarily against:|Rainbow table attacks|Phishing|Replay attacks|Downgrade attacks|Salts make precomputed tables useless.
+1.4|M|bcrypt, PBKDF2 and Argon2 are examples of:|Key stretching|Symmetric ciphers|Steganography|Key exchange|They deliberately slow hashing to resist brute force.
+1.4|S|A merchant replaces stored card numbers with random values mapped in a secure vault to reduce PCI scope. This is:|Tokenization|Hashing|Masking|Steganography|Tokenization substitutes data with a token; the vault maps it back.
+1.4|S|A help desk screen shows only the last four digits of a customer's card number. This is:|Data masking|Tokenization|Encryption|Obfuscation via steganography|Masking hides part of the data on display.
+1.4|M|Hiding a message inside the pixels of an image is:|Steganography|Tokenization|Masking|Hashing|Steganography conceals the existence of data.
+1.4|M|Which provides integrity and authentication but NOT non-repudiation?|HMAC|Digital signature|RSA signature|ECDSA|HMAC uses a shared key, so either party could have created it.
+1.4|S|An attacker steals a web server's private key and cannot decrypt previously recorded TLS sessions. What property made this so?|Perfect forward secrecy|Key escrow|Certificate pinning|OCSP stapling|Ephemeral keys (ECDHE) protect past sessions.
+1.4|M|Which hashing algorithm is considered broken due to collisions?|MD5|SHA-256|SHA-3|SHA-512|MD5 (and SHA-1) have practical collisions.
+1.4|M|Third-party storage of encryption keys for recovery is called:|Key escrow|Key stretching|Key rotation|Key exchange|Escrow holds a copy of keys.
+1.4|M|Which encrypts the entire drive including the OS?|Full-disk encryption|File-level encryption|Record-level encryption|Transport encryption|FDE (BitLocker, FileVault) covers the whole volume.
+1.4|S|A DBA must encrypt only the SSN column in a customer table. Best scope?|Field/record-level encryption|Full-disk encryption|Transport encryption|Volume encryption|Granular encryption protects specific fields even from DB users.
+1.4|M|A distributed, append-only ledger that is tamper-evident is a:|Blockchain|CRL|Key vault|Certificate chain|Blockchain is an open public ledger.
+1.4|M|Why is a root CA often kept offline?|To protect its private key from compromise|To speed up OCSP|To reduce certificate cost|To support wildcards|If the root key is compromised, the whole chain of trust fails.
+1.4|S|Internal test servers use certificates the company generated itself, and browsers show warnings. These certificates are:|Self-signed|Wildcard|Extended validation|Revoked|Self-signed certs aren't trusted by public browsers by default.
+1.4|M|In asymmetric encryption, to send Alice a confidential message you encrypt with:|Alice's public key|Alice's private key|Your private key|A shared symmetric key from a CRL|Only Alice's private key can decrypt it.
+1.4|M|To digitally sign a document, the sender uses:|Their own private key|Their own public key|The recipient's public key|The CA's public key|Others verify with the sender's public key.
+1.4|M|Which cloud service manages encryption keys for customer resources?|KMS|TPM|CRL|SCAP|Key Management Service (e.g., AWS KMS).
+1.4|S|A mobile platform isolates biometric data in a separate processor area inaccessible to the main OS. This is a:|Secure enclave|HSM|Key escrow|TPM attestation server|Secure enclaves isolate sensitive processing.
+1.4|M|Increasing key length from 128 to 256 bits generally:|Increases resistance to brute force|Makes hashing reversible|Removes the need for key exchange|Reduces encryption strength|Longer keys exponentially increase keyspace.
+1.2|S|A visitor badge, sign-in log, and escort requirement are used at a data center. Which goal do these mainly serve?|Controlling and recording physical access|Ensuring data integrity|Providing non-repudiation of email|Network segmentation|They are physical access controls with accountability.
