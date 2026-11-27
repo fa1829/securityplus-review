@@ -34,6 +34,53 @@ def validate(qs) -> list[str]:
     return errors
 
 
+NOTE_FILES = {
+    "1": "notes/D1-General-Security-Concepts.md",
+    "2": "notes/D2-Threats-Vulnerabilities-Mitigations.md",
+    "3": "notes/D3-Security-Architecture.md",
+    "4": "notes/D4-Security-Operations.md",
+    "5": "notes/D5-Program-Management-Oversight.md",
+}
+WEIGHTS = {"1": "12%", "2": "22%", "3": "18%", "4": "28%", "5": "20%"}
+
+
+def obj_link(obj: str) -> str:
+    d = obj.split(".")[0]
+    return f"[{obj}]({NOTE_FILES[d]}#obj-{obj.replace('.', '-')})"
+
+
+def replace_block(text: str, name: str, body: str) -> str:
+    start, end = f"<!-- {name}:START -->", f"<!-- {name}:END -->"
+    a, b = text.index(start) + len(start), text.index(end)
+    return text[:a] + "\n" + body.rstrip() + "\n" + text[b:]
+
+
+def update_readme(by_domain) -> None:
+    import re
+    toc = []
+    for d, path in NOTE_FILES.items():
+        n = len(by_domain[d])
+        toc.append(f"**[Domain {d} — {DOMAINS[d]}]({path})** ({WEIGHTS[d]}) · "
+                   f"[{n} questions](questions/D{d}-questions.md)\n")
+        text = (ROOT / path).read_text(encoding="utf-8")
+        for obj, title in re.findall(r"^## (\d\.\d) (.+)$", text, re.M):
+            toc.append(f"- {obj_link(obj)} {title.replace('⚠️', '').strip()}")
+        toc.append("")
+    rows = ["| Acronym | Stands for | Short explanation | Obj |", "|---|---|---|---|"]
+    entries = []
+    for line in (ROOT / "tools" / "glossary.txt").read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            acr, full, expl, obj = [p.strip() for p in line.split("|")]
+            entries.append((acr, full, expl, obj))
+    entries.sort(key=lambda e: ("~" if e[0][0].isdigit() else "") + e[0].upper())
+    rows += [f"| **{a}** | {f} | {e} | {obj_link(o)} |" for a, f, e, o in entries]
+    readme = ROOT / "README.md"
+    text = readme.read_text(encoding="utf-8")
+    text = replace_block(text, "TOC", "\n".join(toc))
+    text = replace_block(text, "GLOSSARY", f"{len(entries)} terms.\n\n" + "\n".join(rows))
+    readme.write_text(text, encoding="utf-8")
+
+
 def main() -> int:
     qs = load()
     errors = validate(qs)
@@ -72,6 +119,7 @@ def main() -> int:
     cov += [f"| {o} | {per_obj[o]} |" for o in sorted(per_obj, key=lambda s: tuple(map(int, s.split("."))))]
     (OUT / "coverage.md").write_text("\n".join(cov) + "\n", encoding="utf-8")
 
+    update_readme(by_domain)
     print(f"OK: {len(qs)} questions, {len(scen)} scenario, letters {dict(dist)}")
     return 0
 
