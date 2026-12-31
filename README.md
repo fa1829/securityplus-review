@@ -19,6 +19,7 @@ Use this repository to reinforce core cybersecurity concepts and evaluate study 
 - [Question bank at a glance](#question-bank-at-a-glance)
 - [Using it](#using-it)
 - [Honest limitations](#honest-limitations)
+- [**Security engineer interview prep**](docs/interview-prep.md): 85 model answers covering 94 common interview questions, with 23 diagrams
 - Cheat sheets: [**last-minute review (164 facts)**](cheatsheets/last-minute-review.md) · [my confusing pairs](cheatsheets/my-confusing-pairs.md) · [ports & protocols](cheatsheets/ports-protocols.md)
 
 ## Exam outline — concepts by objective
@@ -245,6 +246,8 @@ Links in the last column go to the objective where the term is explained. Edit `
 
 ```
 notes/                 Crisp notes per domain, organized by objective (1.1 … 5.6)
+docs/
+  interview-prep.md      Interview questions regrouped by topic, with my own answers and Mermaid diagrams
 cheatsheets/
   last-minute-review.md   164 high-yield facts by objective + numbers to know (read before the exam)
   my-confusing-pairs.md   Every pair I mixed up, with the date I slipped
